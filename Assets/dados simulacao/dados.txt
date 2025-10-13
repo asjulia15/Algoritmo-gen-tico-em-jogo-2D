@@ -1,0 +1,1 @@
+Frame;Tempo;Distancia0;Distancia1;Distancia2;Distancia3;Distancia4;Distancia5;Distancia6;Distancia7;Distancia8;Distancia9;Distancia10;SomaDosAngulos;SomaDasDistancias;AnguloMedio;AnguloDesejado;ErroGiro;SinalControleDistancia;IntegralGiro;DerivadaGiro;Velocidade;VelocidadeDesejada;ErroVelocidade;SinalControleVelocidade;NewVertical;IntegralSpeed;DerivadaSpeed;NewGear

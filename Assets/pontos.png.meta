@@ -1,0 +1,4238 @@
+fileFormatVersion: 2
+guid: 34b194dd9fd2f66438c61fb6fed02824
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1811371660844268947
+    second: pontos_0
+  - first:
+      213: -7441494488965832907
+    second: pontos_1
+  - first:
+      213: -7221456187790180188
+    second: pontos_2
+  - first:
+      213: -3588871272503213123
+    second: pontos_3
+  - first:
+      213: -9160152598375519665
+    second: pontos_4
+  - first:
+      213: -2034885590193598805
+    second: pontos_5
+  - first:
+      213: 3587106167256614252
+    second: pontos_6
+  - first:
+      213: 2689611453950640002
+    second: pontos_7
+  - first:
+      213: -7271656712611553782
+    second: pontos_8
+  - first:
+      213: -6890466261161733552
+    second: pontos_9
+  - first:
+      213: -5319669702125059208
+    second: pontos_10
+  - first:
+      213: -111265368031418048
+    second: pontos_11
+  - first:
+      213: 6479658615936855901
+    second: pontos_12
+  - first:
+      213: 2242888699096469559
+    second: pontos_13
+  - first:
+      213: 3079967951597182538
+    second: pontos_14
+  - first:
+      213: -271608750444652704
+    second: pontos_15
+  - first:
+      213: -6055598662558851872
+    second: pontos_16
+  - first:
+      213: -8854681036456939001
+    second: pontos_17
+  - first:
+      213: -6981564192762370687
+    second: pontos_18
+  - first:
+      213: 85763800016677479
+    second: pontos_19
+  - first:
+      213: -5527108014652580393
+    second: pontos_20
+  - first:
+      213: -5428758135953884707
+    second: pontos_21
+  - first:
+      213: 1246462482634526420
+    second: pontos_22
+  - first:
+      213: 1147430442870948240
+    second: pontos_23
+  - first:
+      213: 845871859598046709
+    second: pontos_24
+  - first:
+      213: -4130804965524413696
+    second: pontos_25
+  - first:
+      213: 1510164212358885949
+    second: pontos_26
+  - first:
+      213: -3812577140863596580
+    second: pontos_27
+  - first:
+      213: 7917327363175700415
+    second: pontos_28
+  - first:
+      213: 5073423571698984223
+    second: pontos_29
+  - first:
+      213: 8685352501841235834
+    second: pontos_30
+  - first:
+      213: 8558388267352039531
+    second: pontos_31
+  - first:
+      213: -8682592956090267256
+    second: pontos_32
+  - first:
+      213: -7401152599503622572
+    second: pontos_33
+  - first:
+      213: -1992081495612382723
+    second: pontos_34
+  - first:
+      213: 4398611213883045734
+    second: pontos_35
+  - first:
+      213: 962257067844566926
+    second: pontos_36
+  - first:
+      213: -5808902702496940830
+    second: pontos_37
+  - first:
+      213: -6267056761724858381
+    second: pontos_38
+  - first:
+      213: -4270791652217821636
+    second: pontos_39
+  - first:
+      213: 7655810079858134310
+    second: pontos_40
+  - first:
+      213: 6920173621113643262
+    second: pontos_41
+  - first:
+      213: 7154797548677111023
+    second: pontos_42
+  - first:
+      213: -7983520328960958086
+    second: pontos_43
+  - first:
+      213: 2857805447714791827
+    second: pontos_44
+  - first:
+      213: 7198137034723407117
+    second: pontos_45
+  - first:
+      213: -4884335579044766388
+    second: pontos_46
+  - first:
+      213: -4569490654733519558
+    second: pontos_47
+  - first:
+      213: 8370077770861288653
+    second: pontos_48
+  - first:
+      213: 4231706122299206806
+    second: pontos_49
+  - first:
+      213: -5613214841279217681
+    second: pontos_50
+  - first:
+      213: 160985611155529560
+    second: pontos_51
+  - first:
+      213: 7374183193350584893
+    second: pontos_52
+  - first:
+      213: 3147615027348525760
+    second: pontos_53
+  - first:
+      213: 3100329137100636980
+    second: pontos_54
+  - first:
+      213: -140482398688031190
+    second: pontos_55
+  - first:
+      213: -8314455131659445952
+    second: pontos_56
+  - first:
+      213: -7741748179412219253
+    second: pontos_57
+  - first:
+      213: 4645297743587094436
+    second: pontos_58
+  - first:
+      213: -4593726762880963445
+    second: pontos_59
+  - first:
+      213: -6575560687184933688
+    second: pontos_60
+  - first:
+      213: -6730503319583388134
+    second: pontos_61
+  - first:
+      213: 9078470964412268800
+    second: pontos_62
+  - first:
+      213: -1100160133478533615
+    second: pontos_63
+  - first:
+      213: 6794113479835723960
+    second: pontos_64
+  - first:
+      213: 5228920555227883651
+    second: pontos_65
+  - first:
+      213: -1071452212160889282
+    second: pontos_66
+  - first:
+      213: 1116558731567613096
+    second: pontos_67
+  - first:
+      213: -1553333467376843623
+    second: pontos_68
+  - first:
+      213: 7587924774660871146
+    second: pontos_69
+  - first:
+      213: -7378096702678712365
+    second: pontos_70
+  - first:
+      213: 1101852335915668020
+    second: pontos_71
+  - first:
+      213: 778279446686300339
+    second: pontos_72
+  - first:
+      213: -1886467476948741646
+    second: pontos_73
+  - first:
+      213: -256740142155971405
+    second: pontos_74
+  - first:
+      213: -2641898430956645735
+    second: pontos_75
+  - first:
+      213: -2621412842680414843
+    second: pontos_76
+  - first:
+      213: 7530212319581572399
+    second: pontos_77
+  - first:
+      213: -7599149566259246189
+    second: pontos_78
+  - first:
+      213: 9044080917180271474
+    second: pontos_79
+  - first:
+      213: -5755416087359716839
+    second: pontos_80
+  - first:
+      213: 854741087692738506
+    second: pontos_81
+  - first:
+      213: 1677125961447584288
+    second: pontos_82
+  - first:
+      213: -3325163888590029287
+    second: pontos_83
+  - first:
+      213: 2273074537425476266
+    second: pontos_84
+  - first:
+      213: -1904671600903128251
+    second: pontos_85
+  - first:
+      213: -8119955296846368000
+    second: pontos_86
+  - first:
+      213: -3327191403853851781
+    second: pontos_87
+  - first:
+      213: -8622008581396994386
+    second: pontos_88
+  - first:
+      213: -4899965591998229453
+    second: pontos_89
+  - first:
+      213: -5937905535508911388
+    second: pontos_90
+  - first:
+      213: 7807394923728855238
+    second: pontos_91
+  - first:
+      213: 7454145329143598830
+    second: pontos_92
+  - first:
+      213: 1021927640629741494
+    second: pontos_93
+  - first:
+      213: 360262887378338417
+    second: pontos_94
+  - first:
+      213: -7261640959914182216
+    second: pontos_95
+  - first:
+      213: -1202981190185154094
+    second: pontos_96
+  - first:
+      213: -5676842374030250168
+    second: pontos_97
+  - first:
+      213: 1118573196442712983
+    second: pontos_98
+  - first:
+      213: 1806482634145560636
+    second: pontos_99
+  - first:
+      213: -658987292193370358
+    second: pontos_100
+  - first:
+      213: -7897164056756374224
+    second: pontos_101
+  - first:
+      213: 4935399990392903366
+    second: pontos_102
+  - first:
+      213: 5104000550785505871
+    second: pontos_103
+  - first:
+      213: -1220528961446203651
+    second: pontos_104
+  - first:
+      213: 5836078490204847137
+    second: pontos_105
+  - first:
+      213: 1283547328923820067
+    second: pontos_106
+  - first:
+      213: 3866872928636287454
+    second: pontos_107
+  - first:
+      213: -3890543374392171023
+    second: pontos_108
+  - first:
+      213: 4042261379531685563
+    second: pontos_109
+  - first:
+      213: 3898069143647584137
+    second: pontos_110
+  - first:
+      213: 4105318955895719997
+    second: pontos_111
+  - first:
+      213: -2022026773145650409
+    second: pontos_112
+  - first:
+      213: 2073807668986077166
+    second: pontos_113
+  - first:
+      213: -3291808077411137678
+    second: pontos_114
+  - first:
+      213: 4342563004389512962
+    second: pontos_115
+  - first:
+      213: -6622650792100474908
+    second: pontos_116
+  - first:
+      213: 5331099075558178614
+    second: pontos_117
+  - first:
+      213: -2437524085298042799
+    second: pontos_118
+  - first:
+      213: -1402511242336668652
+    second: pontos_119
+  - first:
+      213: -3055347232792317077
+    second: pontos_120
+  - first:
+      213: -6592097033966386956
+    second: pontos_121
+  - first:
+      213: 5508441859740267730
+    second: pontos_122
+  - first:
+      213: -5942379929471625939
+    second: pontos_123
+  - first:
+      213: -7702019881506683281
+    second: pontos_124
+  - first:
+      213: 6183811723749743561
+    second: pontos_125
+  - first:
+      213: 6129197278821845415
+    second: pontos_126
+  - first:
+      213: 1628924722467296506
+    second: pontos_127
+  - first:
+      213: 2342071257253805938
+    second: pontos_128
+  - first:
+      213: 8255638332478664157
+    second: pontos_129
+  - first:
+      213: 8994191296227283337
+    second: pontos_130
+  - first:
+      213: 3841113799652230637
+    second: pontos_131
+  - first:
+      213: 7971275918339934598
+    second: pontos_132
+  - first:
+      213: -8636672546536271547
+    second: pontos_133
+  - first:
+      213: -2711306883295049505
+    second: pontos_134
+  - first:
+      213: 429847881368079980
+    second: pontos_135
+  - first:
+      213: -3421726827830789208
+    second: pontos_136
+  - first:
+      213: 2300565798915775389
+    second: pontos_137
+  - first:
+      213: -4396429625910281529
+    second: pontos_138
+  - first:
+      213: 3084564409423001856
+    second: pontos_139
+  - first:
+      213: -1866917784016037690
+    second: pontos_140
+  - first:
+      213: -2531820220170804843
+    second: pontos_141
+  - first:
+      213: -6995334487817915308
+    second: pontos_142
+  - first:
+      213: 8065419044167427193
+    second: pontos_143
+  - first:
+      213: 582920959567578401
+    second: pontos_144
+  - first:
+      213: -1803373277535901431
+    second: pontos_145
+  - first:
+      213: -9153945440957235003
+    second: pontos_146
+  - first:
+      213: -8548127804102851412
+    second: pontos_147
+  - first:
+      213: 1422629682254769152
+    second: pontos_148
+  - first:
+      213: -338682261304342298
+    second: pontos_149
+  - first:
+      213: 1252974163521115110
+    second: pontos_150
+  - first:
+      213: -4024913051730756218
+    second: pontos_151
+  - first:
+      213: -5414881369525912459
+    second: pontos_152
+  - first:
+      213: -2802589583554094925
+    second: pontos_153
+  - first:
+      213: -3713797053605356169
+    second: pontos_154
+  - first:
+      213: 2791947875574653515
+    second: pontos_155
+  - first:
+      213: -4039177130422349340
+    second: pontos_156
+  - first:
+      213: -7679180108724785023
+    second: pontos_157
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 3
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pontos_0
+      rect:
+        serializedVersion: 2
+        x: 2037
+        y: 5374
+        width: 126
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39df4d0bde8432910800000000000000
+      internalID: 1811371660844268947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_1
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 5409
+        width: 123
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f1a2360308ab890800000000000000
+      internalID: -7441494488965832907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_2
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 5397
+        width: 125
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a048bdabdb38cb90800000000000000
+      internalID: -7221456187790180188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_3
+      rect:
+        serializedVersion: 2
+        x: 2512
+        y: 5362
+        width: 127
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db387d1a794c13ec0800000000000000
+      internalID: -3588871272503213123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_4
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 5304
+        width: 124
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4aa47d8eb990e080800000000000000
+      internalID: -9160152598375519665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_5
+      rect:
+        serializedVersion: 2
+        x: 2666
+        y: 5315
+        width: 127
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae03f54652a2c3e0800000000000000
+      internalID: -2034885590193598805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_6
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 5258
+        width: 127
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6581f6cd06f7c130800000000000000
+      internalID: 3587106167256614252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_7
+      rect:
+        serializedVersion: 2
+        x: 1765
+        y: 5204
+        width: 116
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fbc800e5b635520800000000000000
+      internalID: 2689611453950640002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_8
+      rect:
+        serializedVersion: 2
+        x: 2964
+        y: 5193
+        width: 126
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e143c2fb2e51b90800000000000000
+      internalID: -7271656712611553782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_9
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 5124
+        width: 125
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05214a651752060a0800000000000000
+      internalID: -6890466261161733552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_10
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 5082
+        width: 105
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8738d6a379cbc26b0800000000000000
+      internalID: -5319669702125059208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_11
+      rect:
+        serializedVersion: 2
+        x: 3252
+        y: 5050
+        width: 125
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0492faebcb4b47ef0800000000000000
+      internalID: -111265368031418048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_12
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 4947
+        width: 95
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f27b43e2f5ce950800000000000000
+      internalID: 6479658615936855901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_13
+      rect:
+        serializedVersion: 2
+        x: 3392
+        y: 4972
+        width: 125
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73012647367502f10800000000000000
+      internalID: 2242888699096469559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_14
+      rect:
+        serializedVersion: 2
+        x: 3531
+        y: 4891
+        width: 124
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e998a988e3eba20800000000000000
+      internalID: 3079967951597182538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_15
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 4803
+        width: 85
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067dbdfc74d0b3cf0800000000000000
+      internalID: -271608750444652704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_16
+      rect:
+        serializedVersion: 2
+        x: 3669
+        y: 4809
+        width: 123
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec59dfa91136fba0800000000000000
+      internalID: -6055598662558851872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_17
+      rect:
+        serializedVersion: 2
+        x: 3805
+        y: 4724
+        width: 123
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702b89ee28add1580800000000000000
+      internalID: -8854681036456939001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_18
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 4653
+        width: 78
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185efc94b508c1f90800000000000000
+      internalID: -6981564192762370687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_19
+      rect:
+        serializedVersion: 2
+        x: 3941
+        y: 4638
+        width: 122
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ae492c8b1b03100800000000000000
+      internalID: 85763800016677479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_20
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 4501
+        width: 72
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd1b676b84cb43b0800000000000000
+      internalID: -5527108014652580393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_21
+      rect:
+        serializedVersion: 2
+        x: 4075
+        y: 4551
+        width: 122
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9f4f6fc3d29a4b0800000000000000
+      internalID: -5428758135953884707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_22
+      rect:
+        serializedVersion: 2
+        x: 4209
+        y: 4462
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de484f16035c4110800000000000000
+      internalID: 1246462482634526420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_23
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 4346
+        width: 66
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091cacf88ed7cef00800000000000000
+      internalID: 1147430442870948240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_24
+      rect:
+        serializedVersion: 2
+        x: 4342
+        y: 4373
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f537d489f32dbb00800000000000000
+      internalID: 845871859598046709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_25
+      rect:
+        serializedVersion: 2
+        x: 4475
+        y: 4283
+        width: 121
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0036f7115ce6ca6c0800000000000000
+      internalID: -4130804965524413696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_26
+      rect:
+        serializedVersion: 2
+        x: 8925
+        y: 4327
+        width: 123
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32b826995e25f410800000000000000
+      internalID: 1510164212358885949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_27
+      rect:
+        serializedVersion: 2
+        x: 9085
+        y: 4318
+        width: 126
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd70d005a41071bc0800000000000000
+      internalID: -3812577140863596580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_28
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 4190
+        width: 62
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7519cf94fffdd60800000000000000
+      internalID: 7917327363175700415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_29
+      rect:
+        serializedVersion: 2
+        x: 4607
+        y: 4193
+        width: 121
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15263abbdb686640800000000000000
+      internalID: 5073423571698984223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_30
+      rect:
+        serializedVersion: 2
+        x: 8616
+        y: 4230
+        width: 127
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f0c4d5512988870800000000000000
+      internalID: 8685352501841235834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_31
+      rect:
+        serializedVersion: 2
+        x: 8766
+        y: 4291
+        width: 127
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60a36de8c085c670800000000000000
+      internalID: 8558388267352039531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_32
+      rect:
+        serializedVersion: 2
+        x: 9239
+        y: 4270
+        width: 127
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8894ee275bb318780800000000000000
+      internalID: -8682592956090267256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_33
+      rect:
+        serializedVersion: 2
+        x: 4739
+        y: 4103
+        width: 121
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ea02a7ce2d94990800000000000000
+      internalID: -7401152599503622572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_34
+      rect:
+        serializedVersion: 2
+        x: 8475
+        y: 4152
+        width: 124
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1256a2f64ba54e0800000000000000
+      internalID: -1992081495612382723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_35
+      rect:
+        serializedVersion: 2
+        x: 9385
+        y: 4196
+        width: 125
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6677c8c18910b0d30800000000000000
+      internalID: 4398611213883045734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_36
+      rect:
+        serializedVersion: 2
+        x: 9521
+        y: 4103
+        width: 119
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ffb7774bf9a5d00800000000000000
+      internalID: 962257067844566926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_37
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 4032
+        width: 60
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecfcdad4c1a26fa0800000000000000
+      internalID: -5808902702496940830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_38
+      rect:
+        serializedVersion: 2
+        x: 4871
+        y: 4012
+        width: 122
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff0e2a5411f609a0800000000000000
+      internalID: -6267056761724858381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_39
+      rect:
+        serializedVersion: 2
+        x: 8215
+        y: 3965
+        width: 119
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c366ad3be991bb4c0800000000000000
+      internalID: -4270791652217821636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_40
+      rect:
+        serializedVersion: 2
+        x: 8342
+        y: 4063
+        width: 122
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d8cc594b6ee3a60800000000000000
+      internalID: 7655810079858134310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_41
+      rect:
+        serializedVersion: 2
+        x: 9645
+        y: 3996
+        width: 115
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0e1866e35690060800000000000000
+      internalID: 6920173621113643262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_42
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 3874
+        width: 56
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec1cb87672fa4360800000000000000
+      internalID: 7154797548677111023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_43
+      rect:
+        serializedVersion: 2
+        x: 5003
+        y: 3922
+        width: 122
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a712c2f2f86d43190800000000000000
+      internalID: -7983520328960958086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_44
+      rect:
+        serializedVersion: 2
+        x: 5135
+        y: 3832
+        width: 122
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3916734d9e6f8a720800000000000000
+      internalID: 2857805447714791827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_45
+      rect:
+        serializedVersion: 2
+        x: 8094
+        y: 3861
+        width: 116
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b547ee7be4e360800000000000000
+      internalID: 7198137034723407117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_46
+      rect:
+        serializedVersion: 2
+        x: 9760
+        y: 3880
+        width: 110
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d1c3f4baa573cb0800000000000000
+      internalID: -4884335579044766388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_47
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 3716
+        width: 54
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a353420b578e590c0800000000000000
+      internalID: -4569490654733519558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_48
+      rect:
+        serializedVersion: 2
+        x: 5268
+        y: 3743
+        width: 122
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc9492d26d782470800000000000000
+      internalID: 8370077770861288653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_49
+      rect:
+        serializedVersion: 2
+        x: 7975
+        y: 3754
+        width: 115
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c6d753c4a0aba30800000000000000
+      internalID: 4231706122299206806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_50
+      rect:
+        serializedVersion: 2
+        x: 9866
+        y: 3757
+        width: 105
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feff99987dad912b0800000000000000
+      internalID: -5613214841279217681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_51
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 3557
+        width: 52
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85fdfd67f8feb3200800000000000000
+      internalID: 160985611155529560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_52
+      rect:
+        serializedVersion: 2
+        x: 5401
+        y: 3656
+        width: 122
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a31545b8c565660800000000000000
+      internalID: 7374183193350584893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_53
+      rect:
+        serializedVersion: 2
+        x: 5535
+        y: 3568
+        width: 122
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c25acac0339eab20800000000000000
+      internalID: 3147615027348525760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_54
+      rect:
+        serializedVersion: 2
+        x: 7865
+        y: 3644
+        width: 108
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4334da78ce4960b20800000000000000
+      internalID: 3100329137100636980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_55
+      rect:
+        serializedVersion: 2
+        x: 9963
+        y: 3627
+        width: 101
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e4101b008ec0ef0800000000000000
+      internalID: -140482398688031190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_56
+      rect:
+        serializedVersion: 2
+        x: 5670
+        y: 3483
+        width: 123
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049d3801c1f1d9c80800000000000000
+      internalID: -8314455131659445952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_57
+      rect:
+        serializedVersion: 2
+        x: 7760
+        y: 3534
+        width: 104
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a8b916c09cf8490800000000000000
+      internalID: -7741748179412219253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_58
+      rect:
+        serializedVersion: 2
+        x: 10052
+        y: 3491
+        width: 96
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afae6a9fa9677040800000000000000
+      internalID: 4645297743587094436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_59
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 3398
+        width: 50
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c664709ddcf30c0800000000000000
+      internalID: -4593726762880963445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_60
+      rect:
+        serializedVersion: 2
+        x: 5806
+        y: 3401
+        width: 124
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc8151d46aeeb4a0800000000000000
+      internalID: -6575560687184933688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_61
+      rect:
+        serializedVersion: 2
+        x: 5944
+        y: 3321
+        width: 124
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e05acf3e27892a0800000000000000
+      internalID: -6730503319583388134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_62
+      rect:
+        serializedVersion: 2
+        x: 7658
+        y: 3397
+        width: 101
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 001cd790e353dfd70800000000000000
+      internalID: 9078470964412268800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_63
+      rect:
+        serializedVersion: 2
+        x: 10132
+        y: 3351
+        width: 91
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11637ffff227bb0f0800000000000000
+      internalID: -1100160133478533615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_64
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 3238
+        width: 49
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b82d41963a894e50800000000000000
+      internalID: 6794113479835723960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_65
+      rect:
+        serializedVersion: 2
+        x: 6084
+        y: 3246
+        width: 125
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388a81d7a8bd09840800000000000000
+      internalID: 5228920555227883651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_66
+      rect:
+        serializedVersion: 2
+        x: 7437
+        y: 3167
+        width: 118
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ef75cc3ef6121f0800000000000000
+      internalID: -1071452212160889282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_67
+      rect:
+        serializedVersion: 2
+        x: 7555
+        y: 3274
+        width: 109
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4c2f52040de7f00800000000000000
+      internalID: 1116558731567613096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_68
+      rect:
+        serializedVersion: 2
+        x: 10204
+        y: 3206
+        width: 85
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994074bf073717ae0800000000000000
+      internalID: -1553333467376843623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_69
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 3079
+        width: 47
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae31c084169bd4960800000000000000
+      internalID: 7587924774660871146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_70
+      rect:
+        serializedVersion: 2
+        x: 6227
+        y: 3177
+        width: 126
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dfba56c32cbb9990800000000000000
+      internalID: -7378096702678712365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_71
+      rect:
+        serializedVersion: 2
+        x: 6373
+        y: 3116
+        width: 127
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43210359cd09a4f00800000000000000
+      internalID: 1101852335915668020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_72
+      rect:
+        serializedVersion: 2
+        x: 7302
+        y: 3084
+        width: 125
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b879b388010dca00800000000000000
+      internalID: 778279446686300339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_73
+      rect:
+        serializedVersion: 2
+        x: 10266
+        y: 3057
+        width: 78
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1942c13dbe1d5e0800000000000000
+      internalID: -1886467476948741646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_74
+      rect:
+        serializedVersion: 2
+        x: 6524
+        y: 3066
+        width: 127
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4c5337330ef6cf0800000000000000
+      internalID: -256740142155971405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_75
+      rect:
+        serializedVersion: 2
+        x: 6679
+        y: 3031
+        width: 126
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992da2adf57165bd0800000000000000
+      internalID: -2641898430956645735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_76
+      rect:
+        serializedVersion: 2
+        x: 6999
+        y: 3015
+        width: 124
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d036e88eede9bd0800000000000000
+      internalID: -2621412842680414843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_77
+      rect:
+        serializedVersion: 2
+        x: 7154
+        y: 3033
+        width: 127
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d0ee73530b08860800000000000000
+      internalID: 7530212319581572399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_78
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 2919
+        width: 46
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bcd044bb56a8690800000000000000
+      internalID: -7599149566259246189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_79
+      rect:
+        serializedVersion: 2
+        x: 6838
+        y: 3015
+        width: 123
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b4b643da7038d70800000000000000
+      internalID: 9044080917180271474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_80
+      rect:
+        serializedVersion: 2
+        x: 10317
+        y: 2904
+        width: 71
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9120b52ef87a020b0800000000000000
+      internalID: -5755416087359716839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_81
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 2759
+        width: 45
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf4bda9d76acdb00800000000000000
+      internalID: 854741087692738506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_82
+      rect:
+        serializedVersion: 2
+        x: 10357
+        y: 2749
+        width: 62
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0223ba71d29564710800000000000000
+      internalID: 1677125961447584288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_83
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 2599
+        width: 44
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e72a09f05aad1d0800000000000000
+      internalID: -3325163888590029287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_84
+      rect:
+        serializedVersion: 2
+        x: 10384
+        y: 2591
+        width: 51
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa1b3f9f359b8f10800000000000000
+      internalID: 2273074537425476266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_85
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2440
+        width: 44
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bf466354f3195e0800000000000000
+      internalID: -1904671600903128251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_86
+      rect:
+        serializedVersion: 2
+        x: 10394
+        y: 2432
+        width: 43
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003bb6bcdaf105f80800000000000000
+      internalID: -8119955296846368000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_87
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 2280
+        width: 43
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73de81eb0173d1d0800000000000000
+      internalID: -3327191403853851781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_88
+      rect:
+        serializedVersion: 2
+        x: 10375
+        y: 2271
+        width: 57
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6667760e8785880800000000000000
+      internalID: -8622008581396994386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_89
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 2120
+        width: 43
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3341f455143dffbb0800000000000000
+      internalID: -4899965591998229453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_90
+      rect:
+        serializedVersion: 2
+        x: 10337
+        y: 2113
+        width: 70
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea6a263062589da0800000000000000
+      internalID: -5937905535508911388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_91
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 1960
+        width: 42
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0eb0a5150795c60800000000000000
+      internalID: 7807394923728855238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_92
+      rect:
+        serializedVersion: 2
+        x: 10279
+        y: 1962
+        width: 83
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeecdbfdea1727760800000000000000
+      internalID: 7454145329143598830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_93
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 1800
+        width: 42
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b783e556cd9e2e00800000000000000
+      internalID: 1021927640629741494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_94
+      rect:
+        serializedVersion: 2
+        x: 10201
+        y: 1821
+        width: 95
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17241f3ff29eff400800000000000000
+      internalID: 360262887378338417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_95
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 1640
+        width: 42
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b973e15508793b90800000000000000
+      internalID: -7261640959914182216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_96
+      rect:
+        serializedVersion: 2
+        x: 10105
+        y: 1692
+        width: 106
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9898f2bf62e4fe0800000000000000
+      internalID: -1202981190185154094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_97
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1480
+        width: 42
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84faa0220fdc731b0800000000000000
+      internalID: -5676842374030250168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_98
+      rect:
+        serializedVersion: 2
+        x: 9871
+        y: 1476
+        width: 119
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bbd3d4568f58f00800000000000000
+      internalID: 1118573196442712983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_99
+      rect:
+        serializedVersion: 2
+        x: 9994
+        y: 1577
+        width: 114
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c387825726ae11910800000000000000
+      internalID: 1806482634145560636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_100
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 1332
+        width: 45
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f41599c8ecad6f0800000000000000
+      internalID: -658987292193370358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_101
+      rect:
+        serializedVersion: 2
+        x: 9598
+        y: 1312
+        width: 125
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035bd00a123a76290800000000000000
+      internalID: -7897164056756374224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_102
+      rect:
+        serializedVersion: 2
+        x: 9738
+        y: 1388
+        width: 123
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6d5d374201e7440800000000000000
+      internalID: 4935399990392903366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_103
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1171
+        width: 57
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ad7f2757d05d640800000000000000
+      internalID: 5104000550785505871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_104
+      rect:
+        serializedVersion: 2
+        x: 9305
+        y: 1188
+        width: 127
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe2cee406fcf0fe0800000000000000
+      internalID: -1220528961446203651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_105
+      rect:
+        serializedVersion: 2
+        x: 9453
+        y: 1246
+        width: 126
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c35f9477aedf050800000000000000
+      internalID: 5836078490204847137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_106
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 1014
+        width: 75
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320e7e0ce7310d110800000000000000
+      internalID: 1283547328923820067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_107
+      rect:
+        serializedVersion: 2
+        x: 9001
+        y: 1091
+        width: 127
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9b0f6e074e9a530800000000000000
+      internalID: 3866872928636287454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_108
+      rect:
+        serializedVersion: 2
+        x: 9154
+        y: 1137
+        width: 127
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5ea1af963020ac0800000000000000
+      internalID: -3890543374392171023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_109
+      rect:
+        serializedVersion: 2
+        x: 8691
+        y: 1015
+        width: 127
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe3440de4ff81830800000000000000
+      internalID: 4042261379531685563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_110
+      rect:
+        serializedVersion: 2
+        x: 8847
+        y: 1051
+        width: 127
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f7609bb39b81630800000000000000
+      internalID: 3898069143647584137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_111
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 872
+        width: 99
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3887d7e6d509f830800000000000000
+      internalID: 4105318955895719997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_112
+      rect:
+        serializedVersion: 2
+        x: 8221
+        y: 927
+        width: 125
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bf25cec5150f3e0800000000000000
+      internalID: -2022026773145650409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_113
+      rect:
+        serializedVersion: 2
+        x: 8378
+        y: 953
+        width: 126
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef55626615a7cc10800000000000000
+      internalID: 2073807668986077166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_114
+      rect:
+        serializedVersion: 2
+        x: 8535
+        y: 982
+        width: 126
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 277c52d8ef52152d0800000000000000
+      internalID: -3291808077411137678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_115
+      rect:
+        serializedVersion: 2
+        x: 7746
+        y: 862
+        width: 125
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207d36b6b02e34c30800000000000000
+      internalID: 4342563004389512962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_116
+      rect:
+        serializedVersion: 2
+        x: 7904
+        y: 881
+        width: 125
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef4461613e9714a0800000000000000
+      internalID: -6622650792100474908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_117
+      rect:
+        serializedVersion: 2
+        x: 8063
+        y: 903
+        width: 125
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ffe052d5edbf940800000000000000
+      internalID: 5331099075558178614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_118
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 767
+        width: 120
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158e95c42cc2c2ed0800000000000000
+      internalID: -2437524085298042799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_119
+      rect:
+        serializedVersion: 2
+        x: 7110
+        y: 800
+        width: 123
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414f707b477498ce0800000000000000
+      internalID: -1402511242336668652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_120
+      rect:
+        serializedVersion: 2
+        x: 7269
+        y: 814
+        width: 124
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f0f331e93995d0800000000000000
+      internalID: -3055347232792317077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_121
+      rect:
+        serializedVersion: 2
+        x: 7428
+        y: 828
+        width: 124
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0078d8caa2484a0800000000000000
+      internalID: -6592097033966386956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_122
+      rect:
+        serializedVersion: 2
+        x: 7587
+        y: 844
+        width: 125
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4f5bbbfaae17c40800000000000000
+      internalID: 5508441859740267730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_123
+      rect:
+        serializedVersion: 2
+        x: 6152
+        y: 745
+        width: 122
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25de6f20fc688da0800000000000000
+      internalID: -5942379929471625939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_124
+      rect:
+        serializedVersion: 2
+        x: 6312
+        y: 752
+        width: 122
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f664ccd89bdec1590800000000000000
+      internalID: -7702019881506683281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_125
+      rect:
+        serializedVersion: 2
+        x: 6471
+        y: 760
+        width: 123
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbdfffdfff41d550800000000000000
+      internalID: 6183811723749743561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_126
+      rect:
+        serializedVersion: 2
+        x: 6631
+        y: 768
+        width: 123
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9877283784f0550800000000000000
+      internalID: 6129197278821845415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_127
+      rect:
+        serializedVersion: 2
+        x: 6791
+        y: 778
+        width: 123
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4d388976a1b9610800000000000000
+      internalID: 1628924722467296506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_128
+      rect:
+        serializedVersion: 2
+        x: 6950
+        y: 789
+        width: 124
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ff34f4665b08020800000000000000
+      internalID: 2342071257253805938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_129
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 709
+        width: 126
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd2d79b25be19270800000000000000
+      internalID: 8255638332478664157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_130
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 687
+        width: 124
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9819985a459c1dc70800000000000000
+      internalID: 8994191296227283337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_131
+      rect:
+        serializedVersion: 2
+        x: 2162
+        y: 696
+        width: 124
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de54f1256a06e4530800000000000000
+      internalID: 3841113799652230637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_132
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 705
+        width: 122
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689074fc639af9e60800000000000000
+      internalID: 7971275918339934598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_133
+      rect:
+        serializedVersion: 2
+        x: 2473
+        y: 706
+        width: 131
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5415656f310642880800000000000000
+      internalID: -8636672546536271547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_134
+      rect:
+        serializedVersion: 2
+        x: 2633
+        y: 712
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8802831c08f5ad0800000000000000
+      internalID: -2711306883295049505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_135
+      rect:
+        serializedVersion: 2
+        x: 2793
+        y: 711
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e0664ee5027f500800000000000000
+      internalID: 429847881368079980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_136
+      rect:
+        serializedVersion: 2
+        x: 2953
+        y: 710
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abb8b444959380d0800000000000000
+      internalID: -3421726827830789208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_137
+      rect:
+        serializedVersion: 2
+        x: 3113
+        y: 709
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b99cab7604def10800000000000000
+      internalID: 2300565798915775389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_138
+      rect:
+        serializedVersion: 2
+        x: 3273
+        y: 709
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca3d9b6c8ebcf2c0800000000000000
+      internalID: -4396429625910281529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_139
+      rect:
+        serializedVersion: 2
+        x: 3433
+        y: 708
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0097876dcf29eca20800000000000000
+      internalID: 3084564409423001856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_140
+      rect:
+        serializedVersion: 2
+        x: 3593
+        y: 708
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c85dd2ba206716e0800000000000000
+      internalID: -1866917784016037690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_141
+      rect:
+        serializedVersion: 2
+        x: 3753
+        y: 708
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59161958cea2ddcd0800000000000000
+      internalID: -2531820220170804843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_142
+      rect:
+        serializedVersion: 2
+        x: 3913
+        y: 708
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454f290a8549bee90800000000000000
+      internalID: -6995334487817915308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_143
+      rect:
+        serializedVersion: 2
+        x: 4073
+        y: 708
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974254463ef1eef60800000000000000
+      internalID: 8065419044167427193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_144
+      rect:
+        serializedVersion: 2
+        x: 4233
+        y: 709
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125c7273683f61800800000000000000
+      internalID: 582920959567578401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_145
+      rect:
+        serializedVersion: 2
+        x: 4393
+        y: 709
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9096a0b0f8129f6e0800000000000000
+      internalID: -1803373277535901431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_146
+      rect:
+        serializedVersion: 2
+        x: 4553
+        y: 710
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c000720f17a6f080800000000000000
+      internalID: -9153945440957235003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_147
+      rect:
+        serializedVersion: 2
+        x: 4713
+        y: 712
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca44fc55d03fe5980800000000000000
+      internalID: -8548127804102851412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_148
+      rect:
+        serializedVersion: 2
+        x: 4873
+        y: 713
+        width: 121
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ce8b998223eb310800000000000000
+      internalID: 1422629682254769152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_149
+      rect:
+        serializedVersion: 2
+        x: 5033
+        y: 716
+        width: 121
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e88a3b1742cc4bf0800000000000000
+      internalID: -338682261304342298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_150
+      rect:
+        serializedVersion: 2
+        x: 5193
+        y: 718
+        width: 121
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e31b69fc55736110800000000000000
+      internalID: 1252974163521115110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_151
+      rect:
+        serializedVersion: 2
+        x: 5353
+        y: 721
+        width: 122
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d31c387e2a428c0800000000000000
+      internalID: -4024913051730756218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_152
+      rect:
+        serializedVersion: 2
+        x: 5513
+        y: 725
+        width: 122
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cf68c651a7ad4b0800000000000000
+      internalID: -5414881369525912459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_153
+      rect:
+        serializedVersion: 2
+        x: 5672
+        y: 729
+        width: 123
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b85c0d5f933b19d0800000000000000
+      internalID: -2802589583554094925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_154
+      rect:
+        serializedVersion: 2
+        x: 5832
+        y: 734
+        width: 123
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dd5fb9141f57cc0800000000000000
+      internalID: -3713797053605356169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_155
+      rect:
+        serializedVersion: 2
+        x: 5992
+        y: 739
+        width: 123
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42a80beccdfeb620800000000000000
+      internalID: 2791947875574653515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_156
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 685
+        width: 121
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e15b44ecc5f1f7c0800000000000000
+      internalID: -4039177130422349340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pontos_157
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 687
+        width: 123
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180b63d80621e6590800000000000000
+      internalID: -7679180108724785023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pontos_0: 1811371660844268947
+      pontos_1: -7441494488965832907
+      pontos_10: -5319669702125059208
+      pontos_100: -658987292193370358
+      pontos_101: -7897164056756374224
+      pontos_102: 4935399990392903366
+      pontos_103: 5104000550785505871
+      pontos_104: -1220528961446203651
+      pontos_105: 5836078490204847137
+      pontos_106: 1283547328923820067
+      pontos_107: 3866872928636287454
+      pontos_108: -3890543374392171023
+      pontos_109: 4042261379531685563
+      pontos_11: -111265368031418048
+      pontos_110: 3898069143647584137
+      pontos_111: 4105318955895719997
+      pontos_112: -2022026773145650409
+      pontos_113: 2073807668986077166
+      pontos_114: -3291808077411137678
+      pontos_115: 4342563004389512962
+      pontos_116: -6622650792100474908
+      pontos_117: 5331099075558178614
+      pontos_118: -2437524085298042799
+      pontos_119: -1402511242336668652
+      pontos_12: 6479658615936855901
+      pontos_120: -3055347232792317077
+      pontos_121: -6592097033966386956
+      pontos_122: 5508441859740267730
+      pontos_123: -5942379929471625939
+      pontos_124: -7702019881506683281
+      pontos_125: 6183811723749743561
+      pontos_126: 6129197278821845415
+      pontos_127: 1628924722467296506
+      pontos_128: 2342071257253805938
+      pontos_129: 8255638332478664157
+      pontos_13: 2242888699096469559
+      pontos_130: 8994191296227283337
+      pontos_131: 3841113799652230637
+      pontos_132: 7971275918339934598
+      pontos_133: -8636672546536271547
+      pontos_134: -2711306883295049505
+      pontos_135: 429847881368079980
+      pontos_136: -3421726827830789208
+      pontos_137: 2300565798915775389
+      pontos_138: -4396429625910281529
+      pontos_139: 3084564409423001856
+      pontos_14: 3079967951597182538
+      pontos_140: -1866917784016037690
+      pontos_141: -2531820220170804843
+      pontos_142: -6995334487817915308
+      pontos_143: 8065419044167427193
+      pontos_144: 582920959567578401
+      pontos_145: -1803373277535901431
+      pontos_146: -9153945440957235003
+      pontos_147: -8548127804102851412
+      pontos_148: 1422629682254769152
+      pontos_149: -338682261304342298
+      pontos_15: -271608750444652704
+      pontos_150: 1252974163521115110
+      pontos_151: -4024913051730756218
+      pontos_152: -5414881369525912459
+      pontos_153: -2802589583554094925
+      pontos_154: -3713797053605356169
+      pontos_155: 2791947875574653515
+      pontos_156: -4039177130422349340
+      pontos_157: -7679180108724785023
+      pontos_16: -6055598662558851872
+      pontos_17: -8854681036456939001
+      pontos_18: -6981564192762370687
+      pontos_19: 85763800016677479
+      pontos_2: -7221456187790180188
+      pontos_20: -5527108014652580393
+      pontos_21: -5428758135953884707
+      pontos_22: 1246462482634526420
+      pontos_23: 1147430442870948240
+      pontos_24: 845871859598046709
+      pontos_25: -4130804965524413696
+      pontos_26: 1510164212358885949
+      pontos_27: -3812577140863596580
+      pontos_28: 7917327363175700415
+      pontos_29: 5073423571698984223
+      pontos_3: -3588871272503213123
+      pontos_30: 8685352501841235834
+      pontos_31: 8558388267352039531
+      pontos_32: -8682592956090267256
+      pontos_33: -7401152599503622572
+      pontos_34: -1992081495612382723
+      pontos_35: 4398611213883045734
+      pontos_36: 962257067844566926
+      pontos_37: -5808902702496940830
+      pontos_38: -6267056761724858381
+      pontos_39: -4270791652217821636
+      pontos_4: -9160152598375519665
+      pontos_40: 7655810079858134310
+      pontos_41: 6920173621113643262
+      pontos_42: 7154797548677111023
+      pontos_43: -7983520328960958086
+      pontos_44: 2857805447714791827
+      pontos_45: 7198137034723407117
+      pontos_46: -4884335579044766388
+      pontos_47: -4569490654733519558
+      pontos_48: 8370077770861288653
+      pontos_49: 4231706122299206806
+      pontos_5: -2034885590193598805
+      pontos_50: -5613214841279217681
+      pontos_51: 160985611155529560
+      pontos_52: 7374183193350584893
+      pontos_53: 3147615027348525760
+      pontos_54: 3100329137100636980
+      pontos_55: -140482398688031190
+      pontos_56: -8314455131659445952
+      pontos_57: -7741748179412219253
+      pontos_58: 4645297743587094436
+      pontos_59: -4593726762880963445
+      pontos_6: 3587106167256614252
+      pontos_60: -6575560687184933688
+      pontos_61: -6730503319583388134
+      pontos_62: 9078470964412268800
+      pontos_63: -1100160133478533615
+      pontos_64: 6794113479835723960
+      pontos_65: 5228920555227883651
+      pontos_66: -1071452212160889282
+      pontos_67: 1116558731567613096
+      pontos_68: -1553333467376843623
+      pontos_69: 7587924774660871146
+      pontos_7: 2689611453950640002
+      pontos_70: -7378096702678712365
+      pontos_71: 1101852335915668020
+      pontos_72: 778279446686300339
+      pontos_73: -1886467476948741646
+      pontos_74: -256740142155971405
+      pontos_75: -2641898430956645735
+      pontos_76: -2621412842680414843
+      pontos_77: 7530212319581572399
+      pontos_78: -7599149566259246189
+      pontos_79: 9044080917180271474
+      pontos_8: -7271656712611553782
+      pontos_80: -5755416087359716839
+      pontos_81: 854741087692738506
+      pontos_82: 1677125961447584288
+      pontos_83: -3325163888590029287
+      pontos_84: 2273074537425476266
+      pontos_85: -1904671600903128251
+      pontos_86: -8119955296846368000
+      pontos_87: -3327191403853851781
+      pontos_88: -8622008581396994386
+      pontos_89: -4899965591998229453
+      pontos_9: -6890466261161733552
+      pontos_90: -5937905535508911388
+      pontos_91: 7807394923728855238
+      pontos_92: 7454145329143598830
+      pontos_93: 1021927640629741494
+      pontos_94: 360262887378338417
+      pontos_95: -7261640959914182216
+      pontos_96: -1202981190185154094
+      pontos_97: -5676842374030250168
+      pontos_98: 1118573196442712983
+      pontos_99: 1806482634145560636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
